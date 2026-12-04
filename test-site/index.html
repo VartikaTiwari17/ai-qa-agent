@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopEasy - Demo Store</title>
+<style>
+  body{font-family:Arial,sans-serif;margin:0;background:#fff;color:#222}
+  header{background:#1e293b;color:#fff;padding:16px 24px}
+  nav a{color:#93c5fd;margin-right:16px}
+  main{padding:24px}
+  .hero{position:relative;height:200px;background:#e2e8f0;margin-bottom:24px}
+  .hero h2{position:absolute;top:60px;left:20px;margin:0;font-size:32px}
+  .hero p.sub{position:absolute;top:75px;left:30px;margin:0;font-size:20px;color:#b91c1c}
+  .cards{display:flex;gap:16px;margin-bottom:24px}
+  .card{border:1px solid #ccc;padding:12px;width:200px;flex:none}
+  .badge{width:90px;height:24px;overflow:hidden;white-space:nowrap;background:#fde68a;display:inline-block;margin:0 0 16px}
+  .faint{color:#d3d3d3}
+  .price-table{width:900px;border-collapse:collapse;margin-bottom:24px}
+  form label{display:block;margin-bottom:8px}
+  button{padding:8px 16px;margin-right:8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>ShopEasy</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="/does-not-exist">Sale</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Welcome to ShopEasy</h1>
+
+  <section class="hero">
+    <h2>Mega Summer Sale</h2>
+    <p class="sub">Up to 50% off everything</p>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <img src="images/product-missing.png" alt="Blue headphones" width="120" height="80">
+      <p>Headphones</p>
+    </div>
+    <div class="card">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='80'%3E%3Crect width='120' height='80' fill='%2394a3b8'/%3E%3C/svg%3E" width="120" height="80">
+      <p>Backpack</p>
+    </div>
+  </section>
+
+  <p class="badge">Limited time offer today only</p>
+  <p class="faint">Free shipping on orders above fifty dollars.</p>
+
+  <button onclick="addToCart()">Add to Cart</button>
+  <button disabled>Checkout</button>
+
+  <h2>Pricing</h2>
+  <table class="price-table" border="1">
+    <tr><td>Basic</td><td>$10</td><td>Free shipping on selected regions only</td><td>Cancel anytime</td></tr>
+    <tr><td>Pro</td><td>$25</td><td>Priority shipping on all orders worldwide</td><td>Cancel anytime</td></tr>
+  </table>
+
+  <h2>Contact us</h2>
+  <form id="contact" onsubmit="return sendMessage(event)">
+    <label>Name <input name="name" type="text"></label>
+    <label>Email <input name="email" type="email"></label>
+    <label>Message <textarea name="message"></textarea></label>
+    <button type="submit">Send</button>
+  </form>
+</main>
+
+<script>
+  function sendMessage(e){ e.preventDefault(); submitToServer(); return false; }
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "ai-qa-agent",
+  "version": "1.0.0",
+  "description": "AI-powered visual website testing agent using Playwright and Claude",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "setup": "playwright install chromium"
+  },
+  "keywords": [
+    "qa",
+    "playwright",
+    "ai",
+    "testing",
+    "claude"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@google/genai": "^3.7.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "playwright": "^1.49.0"
+  }
+}
